@@ -3,8 +3,8 @@ Filerne der ligger her tilhører et programmeringsprojekt som en årsprøve i pr
 Afleveringsfristen - 20/5/2026
 
 Kræver følgende biblioteker:
-Flask
-Datetime
-Requests
+Flask,
+Datetime,
+Requests.
 
 ``` pip install Flask datetime requests ```
