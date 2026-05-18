@@ -8,3 +8,5 @@ Datetime,
 Requests.
 
 ``` pip install Flask datetime requests ```
+
+Det anbefales at køre direkte fra VS Code, hvor app.py er det som skal køres, da jeg ikke har gjort andet under udviklingen. Enjoy!
