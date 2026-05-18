@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="{{ url_for('static',filename='styles.css') }}">
+</head>
+
+<body>
+    <div class="rød">
+        <div class="orange">
+            <h2>OpenWeather</h2>
+            <p>{{place}}</p>
+            <form action="{{ url_for("index")}}" method="post">
+                <div>
+                    <input style="border-radius: 5px; min-width: 175px; text-align: center;" name="place"
+                        placeholder="Søg efter understøttet by" list="locations" autocomplete="off">
+                    <datalist id="locations">
+                        <option>Nykøbing Sjælland</option>
+                        <option>Holbæk</option>
+                    </datalist>
+                    <button type="submit">Søg</button>
+                </div>
+            </form>
+        </div>
+        <p style="font-size: 10px;">Understøttede byer: <br> Holbæk, Nykøbing Sjælland</p>
+        <div class="blå">
+            <div class="lyserød">
+                <p>Aktuelt vejr</p>
+                <p></p>
+                <p>{{date}}</p>
+            </div>
+            <div class="lyseblå">
+                <div class="lyseblå-sub">
+                    <p style="font-size: 50px;"> {{temp0}}{{tempunit}}</p> <br>
+                    <p style="font-size: 20px;">Realfeel: {{tempfeel}}{{tempunit}}</p>
+                    <p style="font-size: 10px;">Solopgang: {{sunrise}} <br>Solnedgang: {{sunset}}</p>
+                </div>
+                                <div class="lyseblå-sub">
+                    <p style="font-size: 20px;">Maxtemp: {{maxtemp}}{{tempunit}} <br> min temp: {{mintemp}}{{tempunit}}</p>
+                    <p style="font-size: 20px;"> Vindhastighed: {{windspeed}} {{windunit}}</p>
+                    <p style="font-size: 20px;">Nedbør: {{rain0}} mm</p>
+                </div>
+            </div>
+        </div>
+        <div class="gul">
+            <div class="gul-sub">
+                <p>{{hour+1}}:00</p>
+                <p>{{temp1}}{{tempunit}}<br>nedbør: {{rain1}} mm</p>
+            </div>
+            <div class="gul-sub">
+                <p>{{hour+2}}:00</p>
+                <p>{{temp2}}{{tempunit}}<br>nedbør: {{rain2}} mm</p>
+            </div>
+            <div class="gul-sub">
+                <p>{{hour+3}}:00</p>
+                <p>{{temp3}}{{tempunit}}<br>nedbør: {{rain3}} mm</p>
+            </div>
+            <div class="gul-sub">
+                <p>{{hour+4}}:00</p>
+                <p>{{temp4}}{{tempunit}}<br>nedbør: {{rain4}} mm</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

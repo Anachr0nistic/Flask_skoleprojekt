@@ -1,0 +1,55 @@
+.rød {
+   display: flex;
+   flex-direction: column; 
+   justify-content: space-between;
+}
+.orange {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border:solid;
+    border-radius: 5px;
+    border-color: black;
+    align-items: center;
+    padding: 5px;
+    height: 20px;
+}
+.blå {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    border: solid;
+    border-color: black;
+    border-radius: 5px;
+    align-self: center;
+    padding: 5px;
+}
+.lyserød {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom: dotted;
+}
+.lyseblå {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.lyseblå-sub {
+    display: flex;
+    flex-direction: column;
+}
+.gul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 45px;
+}
+.gul-sub {
+    border: solid;
+    border-color: black;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
